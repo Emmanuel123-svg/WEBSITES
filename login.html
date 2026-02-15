@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sample Login</title>
+
+<link rel="shortcut icon" href="image/">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins, Arial, sans-serif;
+}
+
+body{
+    background: #240101;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+nav{
+    background: #6d521c;
+    padding: 15px 40px;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav img{
+    height: 50px;
+}
+
+.nav button{
+    background: white;
+    color: #6d521c;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.login-container{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box{
+    background: rgba(109,82,28,0.7);
+    padding: 40px;
+    border-radius: 20px;
+    width: 350px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.login-box h1{
+    color: goldenrod;
+    margin-bottom: 20px;
+}
+
+.input-box{
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    background: #2c0a0a;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.input-box i{
+    color: goldenrod;
+    margin-right: 10px;
+}
+
+.input-box input{
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 14px;
+}
+
+
+.login-btn{
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    font-weight: bold;
+    background: goldenrod;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.login-btn:hover{
+    background: white;
+    color: #6d521c;
+}
+
+
+.links{
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.links a{
+    color: white;
+    text-decoration: none;
+}
+
+.links a:hover{
+    color: goldenrod;
+}
+
+
+footer{
+    background: linear-gradient(to right,#00093c,#2d0b00);
+    padding: 20px;
+    text-align: center;
+    color: #ccc;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+
+<nav>
+  <div class="nav">
+      <img src="profile.png" alt="logo">
+      <a href="home.html"><button>Home</button></a>
+  </div>
+</nav>
+
+<div class="login-container">
+
+  <div class="login-box">
+      <h1>Login</h1>
+
+      <form>
+          <div class="input-box">
+              <i class="fa fa-user"></i>
+              <input type="text" placeholder="Username" required>
+          </div>
+
+          <div class="input-box">
+              <i class="fa fa-lock"></i>
+              <input type="password" placeholder="Password" required>
+          </div>
+
+          <button type="submit" class="login-btn">LOGIN</button>
+
+          <div class="links">
+              <p><a href="#">Forgot password?</a></p>
+              <p>Don't have account? <a href="signup.html">Sign up</a></p>
+          </div>
+      </form>
+  </div>
+
+</div>

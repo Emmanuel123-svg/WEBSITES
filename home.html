@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page</title>
+    <style>
+          * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+       body{
+            background: #240101;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+         h1{
+            text-align: center;
+            color: goldenrod;
+            margin-bottom: 20px;
+        }
+
+      
+        nav{
+            color: aliceblue;
+            background: #6d521c;
+            padding: 15px 40px;
+        }
+        .nav{
+            color: aliceblue;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+         .nav button{
+            background: white;
+            color: #6d521c;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+       
+         .cardContainer{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+            gap: 20px;
+            padding: 0 40px;
+        }
+
+      .card{
+            background: #2c0a0a;
+            border-radius: 10px;
+            padding: 10px;
+            text-align: center;
+            transition: 0.2s ease;
+        }
+        
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+         .card img{
+            width: 24em;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+          .card h3 {
+            padding: 10px;
+            font-size: 1.1rem;
+            text-align: center;
+            color: goldenrod;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Simple Home page</h1>
+       <nav>
+        <div class="nav">
+                
+                <a href="login.html"><button>Login</button></a>
+                <a href="signup.html"><button>Signup</button></a>
+       </div>
+        
+       </nav>
+
+    <main id="cardContainer">
+         <div class="card" data-category="Mastery Hub">
+           <a href="https://masteryhub.co.rw/">
+            <img src="MHR LOGO.png" alt="Mastery Hub">
+            <h3>Mastery Hub</h3> 
+            </a>
+        </div>
+
+        <div class="card" data-category="Members">
+            
+            <img src="members.jpg" alt="Members">
+            <h3>Club Members</h3> 
+        </div>
+        <div class="card" data-category="Coding">
+             
+            <img src="full stack.jpg" alt="Coding">
+            <h3>Coding</h3>
+             </div> 
+        <div class="card" data-category="Robotics">
+           
+            <img src="robo.png" alt="Robotics">
+            <h3>Robotics Club</h3>
+             
+        </div>
+       
+      
+    </main>
+</body>
+</html>

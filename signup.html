@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register | All Sites</title>
+
+<link rel="shortcut icon" href="image/global.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins, Arial, sans-serif;
+}
+body{
+    background: #240101;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+nav{
+    background: #6d521c;
+    padding: 15px 40px;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav img{
+    height: 50px;
+}
+.nav button{
+    background: white;
+    color: #6d521c;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.register-container{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-box{
+    background: rgba(109,82,28,0.7);
+    padding: 40px;
+    width: 380px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 20px #000;
+}
+
+.register-box h1{
+    color: goldenrod;
+    margin-bottom: 20px;
+}
+
+.input-box{
+    margin: 15px 0;
+    display: flex;
+    background: #2c0a0a;
+    padding: 10px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.input-box i{
+    color: goldenrod;
+    margin-right: 10px;
+}
+.input-box input{
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+}
+
+.register-btn{
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    margin-top: 20px;
+    background: goldenrod;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-btn:hover{
+    background: white;
+    color: #6d521c;
+}
+
+.links{
+    margin-top: 15px;
+}
+.links a{
+    text-decoration: none;
+    color: white;
+}
+.links a:hover{
+    color: goldenrod;
+}
+
+
+footer{
+    background: linear-gradient(to right,#00093c,#2d0b00);
+    padding: 20px;
+    text-align: center;
+    color: #ccc;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="nav">
+        <img src="profile.png">
+        <a href="home.html"><button>Home</button></a>
+    </div>
+</nav>
+
+<div class="register-container">
+    <div class="register-box">
+        <h1>Create Account</h1>
+
+        <form id="registerForm">
+            
+            <div class="input-box">
+                <i class="fa fa-user"></i>
+                <input type="text" id="fullname" placeholder="Full Name" required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa fa-envelope"></i>
+                <input type="email" id="email" placeholder="Email" required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa fa-lock"></i>
+                <input type="password" id="password" placeholder="Password" required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa fa-lock"></i>
+                <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+            </div>
+
+            <button type="submit" class="register-btn">Sign Up</button>
+
+            <div class="links">
+                <p>Already have an account? <a href="login.html">Login</a></p>
+            </div>
+        </form>
+    </div>
+</div>
